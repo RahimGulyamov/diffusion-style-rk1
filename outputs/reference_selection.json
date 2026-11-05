@@ -1,0 +1,12 @@
+{
+  "policy": "first_claude_monet_reference_by_row_index",
+  "row_idx": 198,
+  "chosen_before_test": true,
+  "reason": "Landscape reference reduces explicit portrait-subject cue; no test outputs inspected.",
+  "initial_dev_probe": {
+    "reference_row_idx": 195,
+    "completed_dev_images": 2,
+    "test_images": 0,
+    "excluded_from_final_baseline": true
+  }
+}

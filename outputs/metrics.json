@@ -1,0 +1,227 @@
+[
+  {
+    "image_id": 397133,
+    "split": "dev",
+    "seed": 17,
+    "edge_f1": 0.9119714783237173,
+    "dino_cosine": 0.6607072353363037,
+    "seconds": 19.161068749999686,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 252219,
+    "split": "dev",
+    "seed": 17,
+    "edge_f1": 0.8853671391568756,
+    "dino_cosine": 0.647147536277771,
+    "seconds": 19.252331999996386,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 403385,
+    "split": "dev",
+    "seed": 17,
+    "edge_f1": 0.0,
+    "dino_cosine": 0.0076164361089468,
+    "seconds": 19.036230666999472,
+    "nsfw_detected": true
+  },
+  {
+    "image_id": 6818,
+    "split": "dev",
+    "seed": 17,
+    "edge_f1": 0.8961028452042568,
+    "dino_cosine": 0.5055111050605774,
+    "seconds": 19.11927074999403,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 458054,
+    "split": "dev",
+    "seed": 17,
+    "edge_f1": 0.8887483796945089,
+    "dino_cosine": 0.521952748298645,
+    "seconds": 19.02637649999815,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 331352,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.9208362900984359,
+    "dino_cosine": 0.6380394697189331,
+    "seconds": 19.086797957999806,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 303818,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.796014200622952,
+    "dino_cosine": 0.5256971716880798,
+    "seconds": 19.02711229200213,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 226111,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.9282779112713611,
+    "dino_cosine": 0.643794059753418,
+    "seconds": 18.987194250003085,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 456496,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.6472726708494898,
+    "dino_cosine": 0.6039510369300842,
+    "seconds": 19.3370772499984,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 58636,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.794425177406196,
+    "dino_cosine": 0.821999192237854,
+    "seconds": 19.163194792003196,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 565778,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.5771447660580551,
+    "dino_cosine": 0.799799919128418,
+    "seconds": 18.97612937499798,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 297343,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.8847415224956494,
+    "dino_cosine": 0.3941642642021179,
+    "seconds": 17.832988333000685,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 122745,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.8913078618108907,
+    "dino_cosine": 0.5053988695144653,
+    "seconds": 17.803883041997324,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 500663,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.7791424123634189,
+    "dino_cosine": 0.6189596056938171,
+    "seconds": 17.799188666998816,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 418281,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.8543990426688628,
+    "dino_cosine": 0.6362298727035522,
+    "seconds": 17.799200124994968,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 572517,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.5548172822578264,
+    "dino_cosine": 0.6895949244499207,
+    "seconds": 17.78676387500309,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 80671,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.9053049988174752,
+    "dino_cosine": 0.5752588510513306,
+    "seconds": 17.820087915999466,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 577539,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.9440220962816555,
+    "dino_cosine": 0.6361527442932129,
+    "seconds": 17.80184262500552,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 486438,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.6295719304481169,
+    "dino_cosine": 0.5281598567962646,
+    "seconds": 17.81625562500267,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 238866,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.8029122352092235,
+    "dino_cosine": 0.7502396106719971,
+    "seconds": 17.819382041001518,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 502737,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.0,
+    "dino_cosine": -0.02407861314713955,
+    "seconds": 17.771380958001828,
+    "nsfw_detected": true
+  },
+  {
+    "image_id": 180560,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.743683457476791,
+    "dino_cosine": 0.3637038469314575,
+    "seconds": 17.78799041700404,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 39956,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.8405199066322949,
+    "dino_cosine": 0.6302268505096436,
+    "seconds": 22.55039883399877,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 321214,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.6684724009771121,
+    "dino_cosine": 0.7135180234909058,
+    "seconds": 18.227876999997534,
+    "nsfw_detected": false
+  },
+  {
+    "image_id": 474028,
+    "split": "test",
+    "seed": 17,
+    "edge_f1": 0.742975554126143,
+    "dino_cosine": 0.6576354503631592,
+    "seconds": 18.336315333006496,
+    "nsfw_detected": false
+  }
+]

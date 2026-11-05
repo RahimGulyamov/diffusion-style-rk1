@@ -1,0 +1,20 @@
+{
+  "base": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "controlnet": "lllyasviel/control_v11p_sd15_canny",
+  "ip_adapter": "h94/IP-Adapter",
+  "ip_weight": "ip-adapter_sd15.safetensors",
+  "dino": "facebook/dino-vits16",
+  "size": 512,
+  "steps": 30,
+  "cfg": 7.5,
+  "control_scale": 1.0,
+  "ip_scale": 0.6,
+  "canny_low": 100,
+  "canny_high": 200,
+  "seeds": [17],
+  "negative_prompt": "low quality, blurry, deformed, text, watermark",
+  "style_prompt": ", impressionist painting, visible brushstrokes",
+  "scheduler": "DDIM",
+  "eta": 0.0,
+  "reference_policy": "first_claude_monet_reference_by_row_index"
+}

@@ -1,0 +1,801 @@
+{
+  "style": "Impressionism",
+  "preprocessing": "RGB; center square crop; Lanczos resize 512x512",
+  "wikiart_license": "unknown (HF card); artwork rights are separate; research subset, no blanket CC claim",
+  "coco_license": "per-image Flickr license id; annotations CC BY 4.0",
+  "style_images": [
+    {
+      "row_idx": 3,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000003.png",
+      "sha256": "866f04f7d7fd87974fb2e1948aa3ff975836c44d544582aa9231a99a2fb07fbc",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/3/image/image.jpg"
+    },
+    {
+      "row_idx": 14,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000014.png",
+      "sha256": "539bf5a723336fc720df18cefc850405d937c783f92ecf0cba8b4cf9816dc4c7",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/14/image/image.jpg"
+    },
+    {
+      "row_idx": 22,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000022.png",
+      "sha256": "4b68f05c16bb8bd28264835bf8277c47c3f20c2181558fb97a3ab000d40af0f0",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/22/image/image.jpg"
+    },
+    {
+      "row_idx": 25,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000025.png",
+      "sha256": "18cb9c63433cb3cf997e3cad6a560a549f4bd4927be7d50897119d0208ab6609",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/25/image/image.jpg"
+    },
+    {
+      "row_idx": 40,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000040.png",
+      "sha256": "a694e1f1e03a8092056ce57e7658ca0f81f6056b3c74334d03ee2b37f722f697",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/40/image/image.jpg"
+    },
+    {
+      "row_idx": 43,
+      "artist": "eugene-boudin",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000043.png",
+      "sha256": "a48b92445b44041c16f95cf136cf86f349596473e3bb2cd53caf7fa73ad96163",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/43/image/image.jpg"
+    },
+    {
+      "row_idx": 44,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000044.png",
+      "sha256": "45aadca36a9c9dd1ff762fa3891276c8100ffa764170c4ac3180f30fb369758b",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/44/image/image.jpg"
+    },
+    {
+      "row_idx": 57,
+      "artist": "paul-cezanne",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000057.png",
+      "sha256": "d5cf568a758fa7fbce9e52587deec2024e799c905737a3cbd5ece02d61a18721",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/57/image/image.jpg"
+    },
+    {
+      "row_idx": 67,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000067.png",
+      "sha256": "9722a8b05ba3b0418e19cd8ef79aa10fb36c8d2b4f4e6cef643bceff32cd3a03",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/67/image/image.jpg"
+    },
+    {
+      "row_idx": 71,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000071.png",
+      "sha256": "58d894bd619a9761211d36447ee0ce78234e5d2f6c9cbc811285b8e186ae7ab9",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/71/image/image.jpg"
+    },
+    {
+      "row_idx": 74,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000074.png",
+      "sha256": "618fb63ee6804a9894dc6399a96785e836a8379dedb4d5ea435e29fcd72a33b2",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/74/image/image.jpg"
+    },
+    {
+      "row_idx": 75,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000075.png",
+      "sha256": "da28a0894f5538c2f96612b86ab827dc4fc3b203da9c00abcf5f9899326e69a5",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/75/image/image.jpg"
+    },
+    {
+      "row_idx": 76,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000076.png",
+      "sha256": "ace55fb8aa33eb24696f4798cac2fdcc33a7ceab25b9f3c7124f7faa36b95a4e",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/76/image/image.jpg"
+    },
+    {
+      "row_idx": 77,
+      "artist": "paul-cezanne",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000077.png",
+      "sha256": "e90b599866d897b4e7045cb32eafe729abd5be8b0ca783aff8030a2e0b3cd2f5",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/77/image/image.jpg"
+    },
+    {
+      "row_idx": 78,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000078.png",
+      "sha256": "55c1cd814be19a61650b8ae9091599249cd5fe2b56d43a2c504b0bd28fbf257e",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/78/image/image.jpg"
+    },
+    {
+      "row_idx": 79,
+      "artist": "camille-pissarro",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000079.png",
+      "sha256": "a5b16c650406218bba998081126c9fe74f8db46e41040507cf86d8c6a6ebf200",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/79/image/image.jpg"
+    },
+    {
+      "row_idx": 81,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000081.png",
+      "sha256": "0efb1498e23d978c451d192f8857c79edf290f95c8f3a90b3fa73332ff8f1f23",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/81/image/image.jpg"
+    },
+    {
+      "row_idx": 84,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000084.png",
+      "sha256": "f84913140c34bed126e9eb9910609d2912dcb1a293800733bc215991263038a2",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/84/image/image.jpg"
+    },
+    {
+      "row_idx": 85,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000085.png",
+      "sha256": "23696f334721426c1d36410979d54aecbb5aab343cca7556e8118693dcd9d9cb",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/85/image/image.jpg"
+    },
+    {
+      "row_idx": 86,
+      "artist": "john-singer-sargent",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000086.png",
+      "sha256": "c3cb5035eec23d8ba437e71bf20787a7e1dcc54bbc246c256e5b3e74c814e9b7",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/86/image/image.jpg"
+    },
+    {
+      "row_idx": 89,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000089.png",
+      "sha256": "15484ed6bf9819c17ec9e4cf16bbe0bd7a2a1ca17f80906b32d4ab825f0fe6eb",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/89/image/image.jpg"
+    },
+    {
+      "row_idx": 90,
+      "artist": "paul-cezanne",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000090.png",
+      "sha256": "15b32a3d30af9d52fcb348e49e5d026fb29f36b85d57cd96b6dfdfe2a4802be0",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/90/image/image.jpg"
+    },
+    {
+      "row_idx": 92,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000092.png",
+      "sha256": "c7bebab6f849a1b11c3f14dbe7abd6d54e3b894337c8ba2704a24b738dfe102e",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/92/image/image.jpg"
+    },
+    {
+      "row_idx": 94,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000094.png",
+      "sha256": "0b12bd3359cd709beacfc88eff1b2b8c3f09e00c1a30cfd79c8c86eb20ff89d0",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/94/image/image.jpg"
+    },
+    {
+      "row_idx": 97,
+      "artist": "camille-pissarro",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000097.png",
+      "sha256": "9b8d8ce9a6c8038008e6cba2d85c6846185b5dae62812cc82d9c6b1274d10e3b",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/97/image/image.jpg"
+    },
+    {
+      "row_idx": 116,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000116.png",
+      "sha256": "fdc22502fd931d08ce40faf246957121104b8b8bda220da051bce010e78e2438",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/116/image/image.jpg"
+    },
+    {
+      "row_idx": 119,
+      "artist": "eugene-boudin",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000119.png",
+      "sha256": "4b57ca104faef35dc2c7242e1eb040b68d0253078b995cfaeedff0bf19eab60d",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/119/image/image.jpg"
+    },
+    {
+      "row_idx": 122,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000122.png",
+      "sha256": "e8991cddb64abba16c84214e4e9a7f7bf3b8531ef8baf9f16827656690b38463",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/122/image/image.jpg"
+    },
+    {
+      "row_idx": 126,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000126.png",
+      "sha256": "1b1917adf87d74f1763049153c6ce58879676d484f19a43a6844577db03e0de8",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/126/image/image.jpg"
+    },
+    {
+      "row_idx": 134,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000134.png",
+      "sha256": "54f6143f4f3cd7bd67b39e178e72d3b896e8faddfa96fa45c72caf3346cd8a17",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/134/image/image.jpg"
+    },
+    {
+      "row_idx": 141,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000141.png",
+      "sha256": "053eed02035c80633b5ffc92fbda23f00c49db68a90a275150cfbf4371f59103",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/141/image/image.jpg"
+    },
+    {
+      "row_idx": 143,
+      "artist": "john-singer-sargent",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000143.png",
+      "sha256": "9433b8bac67b1c821965bacd63b90d1f2777fada5f50e0c449b12b55a4860667",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/143/image/image.jpg"
+    },
+    {
+      "row_idx": 148,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000148.png",
+      "sha256": "404bb0c11a4d23aea774aaec9b228e6a1614dda7110afcc9f3e5ea0fc2da4bd6",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/148/image/image.jpg"
+    },
+    {
+      "row_idx": 151,
+      "artist": "john-singer-sargent",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000151.png",
+      "sha256": "73c78c24c6b5071e6c15ad36fc8a1aeb223bb5fc5b2a3d15c706c17fe0f3c6c8",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/151/image/image.jpg"
+    },
+    {
+      "row_idx": 155,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000155.png",
+      "sha256": "a04ec6868e0b960ed6a5daa141b71eb81c6d30c644bdd3eb5ba070d34fda3e97",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/155/image/image.jpg"
+    },
+    {
+      "row_idx": 157,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000157.png",
+      "sha256": "09df632067326276f7a0315cf1a289b0800164f946396f9918dcf56bbd3a8a55",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/157/image/image.jpg"
+    },
+    {
+      "row_idx": 160,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000160.png",
+      "sha256": "ae1da2c021305441e4e66149a1652d61f033120f4a1b3bd23249c5b9bdfda18e",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/160/image/image.jpg"
+    },
+    {
+      "row_idx": 161,
+      "artist": "camille-pissarro",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000161.png",
+      "sha256": "cced96f2c1a5e070389877d88aedbf820878eecee56ec3c265a442b9bb53c111",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/161/image/image.jpg"
+    },
+    {
+      "row_idx": 172,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000172.png",
+      "sha256": "25b85bcbfc922a5bfb228f991dd4a39f289409dc25a5dc8d47024fd034eecd22",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/172/image/image.jpg"
+    },
+    {
+      "row_idx": 177,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "train",
+      "path": "style/train/000177.png",
+      "sha256": "0e03b5a9bb9fd69e190e1fe67df909adda39cf5e83ad805a18cecdacc2c5f127",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/177/image/image.jpg"
+    },
+    {
+      "row_idx": 178,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "dev",
+      "path": "style/dev/000178.png",
+      "sha256": "2cffe4d50e0fa5b25c2bd6307e78d9c2e01ad3038519e716334ceafff2435e26",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/178/image/image.jpg"
+    },
+    {
+      "row_idx": 182,
+      "artist": "john-singer-sargent",
+      "style": "Impressionism",
+      "split": "dev",
+      "path": "style/dev/000182.png",
+      "sha256": "2b3db01674311329f970c2f7175fa9960210f48448cf85df7c49a93f3f9a771e",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/182/image/image.jpg"
+    },
+    {
+      "row_idx": 185,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "dev",
+      "path": "style/dev/000185.png",
+      "sha256": "9f2566ef2b98ce06398794cc44d76a48447d21017c254c94b37ed87fd6759900",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/185/image/image.jpg"
+    },
+    {
+      "row_idx": 186,
+      "artist": "childe-hassam",
+      "style": "Impressionism",
+      "split": "dev",
+      "path": "style/dev/000186.png",
+      "sha256": "3c00a5a95ac87844e91f02d6955fb39ebd06d4f244df0ff25d9d9ecc5b9fc4e9",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/186/image/image.jpg"
+    },
+    {
+      "row_idx": 188,
+      "artist": "edgar-degas",
+      "style": "Impressionism",
+      "split": "dev",
+      "path": "style/dev/000188.png",
+      "sha256": "27d70e5ef37faa24599b3df244fef23bd1d5a2b3f4ab4fce6d49f28a3ed773ca",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/188/image/image.jpg"
+    },
+    {
+      "row_idx": 195,
+      "artist": "pierre-auguste-renoir",
+      "style": "Impressionism",
+      "split": "reference",
+      "path": "style/reference/000195.png",
+      "sha256": "4c73cf1d88749bef8586e5bfb3053aa598eed4adf240b57a626178a369b1f1da",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/195/image/image.jpg"
+    },
+    {
+      "row_idx": 198,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "reference",
+      "path": "style/reference/000198.png",
+      "sha256": "095280e84f9e6a50590524a3c606aea77623beaf41ef3795472d5f1e3d9b1299",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/198/image/image.jpg"
+    },
+    {
+      "row_idx": 216,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "reference",
+      "path": "style/reference/000216.png",
+      "sha256": "7b0db4a16f77c9ce481eceb81c89d01d36b36a4673f0a05a1fa106a0c64d1d53",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/216/image/image.jpg"
+    },
+    {
+      "row_idx": 220,
+      "artist": "camille-pissarro",
+      "style": "Impressionism",
+      "split": "reference",
+      "path": "style/reference/000220.png",
+      "sha256": "69c692359a45b16a6f42ee2a2b1ebfcf39a586f183c4162f3c63803d04347220",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/220/image/image.jpg"
+    },
+    {
+      "row_idx": 228,
+      "artist": "claude-monet",
+      "style": "Impressionism",
+      "split": "reference",
+      "path": "style/reference/000228.png",
+      "sha256": "e458ddb7a79352f89c99838181a28555de82b322c09203834748f60a1e352297",
+      "source": "https://huggingface.co/datasets/huggan/wikiart",
+      "asset_path": "https://datasets-server.huggingface.co/cached-assets/huggan/wikiart/--/d559852d2b232e0fcf195e775866964f0564f2b5/--/default/train/228/image/image.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "image_id": 397133,
+      "row_idx": 0,
+      "split": "dev",
+      "path": "coco/000000397133.png",
+      "caption": "A man is in a kitchen making pizzas.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000397133.jpg",
+      "flickr_url": "http://farm7.staticflickr.com/6116/6255196340_da26cf2c9e_z.jpg",
+      "license_id": 4,
+      "sha256": "4765d91b385e9166a7fc56a109b11a9f95019ec8bdf15bc520487ad01f7195a5"
+    },
+    {
+      "image_id": 252219,
+      "row_idx": 2,
+      "split": "dev",
+      "path": "coco/000000252219.png",
+      "caption": "a person with a shopping cart on a city street ",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000252219.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3446/3232237447_13d84bd0a1_z.jpg",
+      "license_id": 4,
+      "sha256": "52cae5c3ef6d3227405aa63a379bfc2fd106137acfe6da04a9ab79675175b8c4"
+    },
+    {
+      "image_id": 403385,
+      "row_idx": 5,
+      "split": "dev",
+      "path": "coco/000000403385.png",
+      "caption": "A bathroom that has a broken wall in the shower.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000403385.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3526/3768289025_b29315b582_z.jpg",
+      "license_id": 4,
+      "sha256": "a51ea4881eb1caef9f78ea27d20544f9c1fcac7e06cb1450408610fe233c2865"
+    },
+    {
+      "image_id": 6818,
+      "row_idx": 6,
+      "split": "dev",
+      "path": "coco/000000006818.png",
+      "caption": "a couple of buckets in a white room",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000006818.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2318/2068039201_b967c69504_z.jpg",
+      "license_id": 4,
+      "sha256": "b692da59cc9493befe6c567818345c3e577ec6c0e6ef2fd12f3fbd97f60c7a76"
+    },
+    {
+      "image_id": 458054,
+      "row_idx": 8,
+      "split": "dev",
+      "path": "coco/000000458054.png",
+      "caption": "A row of white toilets sitting on top of a dirt ground.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000458054.jpg",
+      "flickr_url": "http://farm9.staticflickr.com/8010/7579121084_7f1d01cd39_z.jpg",
+      "license_id": 4,
+      "sha256": "da56d89644ec33b86887a3db3d590d4ee2a8cb7835d6654a463e578e76a7b5d2"
+    },
+    {
+      "image_id": 331352,
+      "row_idx": 9,
+      "split": "test",
+      "path": "coco/000000331352.png",
+      "caption": "A small closed toilet in a cramped space.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000331352.jpg",
+      "flickr_url": "http://farm1.staticflickr.com/53/136223761_7764eb56fa_z.jpg",
+      "license_id": 4,
+      "sha256": "e3b2f49b5fdabbc0c2d5f0b251545ac37fa018f2b5dbe9fb20fe173834129926"
+    },
+    {
+      "image_id": 303818,
+      "row_idx": 21,
+      "split": "test",
+      "path": "coco/000000303818.png",
+      "caption": "A bus traveling down a curvy road behind a black car.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000303818.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7296/9604033757_c21f78484e_z.jpg",
+      "license_id": 4,
+      "sha256": "a59d0cecab91fbf4cc2c7b93178ebb2c59ec84d8aac249c627a60fbcda353122"
+    },
+    {
+      "image_id": 226111,
+      "row_idx": 25,
+      "split": "test",
+      "path": "coco/000000226111.png",
+      "caption": "A No bicycles, skates or skateboards sign on a pole.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000226111.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3348/3333755023_1a0381e95f_z.jpg",
+      "license_id": 4,
+      "sha256": "e17c117c942d07d6791d676d0e7f2c941367b00220c94b1dc0bd3f4ddeab593e"
+    },
+    {
+      "image_id": 456496,
+      "row_idx": 28,
+      "split": "test",
+      "path": "coco/000000456496.png",
+      "caption": "A woman sitting in front of the Eiffel tower near pigeons.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000456496.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3810/10095484263_8ff0024f65_z.jpg",
+      "license_id": 4,
+      "sha256": "fc5333f6d5065ff1a2717baf9e0642a3d784e9796fc2db0dc90127391e3deba9"
+    },
+    {
+      "image_id": 58636,
+      "row_idx": 29,
+      "split": "test",
+      "path": "coco/000000058636.png",
+      "caption": "A large wooden pole with a green street sign hanging from it.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000058636.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2753/5744540082_707eaf8887_z.jpg",
+      "license_id": 4,
+      "sha256": "2cdf853b11de98eca1cf6279098931edef97458b87a6e45b94fcf7e20a3910dc"
+    },
+    {
+      "image_id": 565778,
+      "row_idx": 32,
+      "split": "test",
+      "path": "coco/000000565778.png",
+      "caption": "A train going back to its coarse filled with people.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000565778.jpg",
+      "flickr_url": "http://farm6.staticflickr.com/5523/9117236902_bea84134a9_z.jpg",
+      "license_id": 4,
+      "sha256": "77295ad3e26b3eef463f1e8034d9539b66821a3ac5e35e946dbc9fa939f8bcdc"
+    },
+    {
+      "image_id": 297343,
+      "row_idx": 33,
+      "split": "test",
+      "path": "coco/000000297343.png",
+      "caption": "A stop sign has been placed upside-down in the grass beside a building. ",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000297343.jpg",
+      "flickr_url": "http://farm5.staticflickr.com/4045/4693556483_48778c7494_z.jpg",
+      "license_id": 4,
+      "sha256": "538f77252ae8de48fad441f4947fe623b72323a82e09e6491d721813806858cd"
+    },
+    {
+      "image_id": 122745,
+      "row_idx": 35,
+      "split": "test",
+      "path": "coco/000000122745.png",
+      "caption": "A stop sign is lit up in the dark of night.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000122745.jpg",
+      "flickr_url": "http://farm2.staticflickr.com/1028/1143164889_bf35e363ed_z.jpg",
+      "license_id": 4,
+      "sha256": "ca20ec82a797f023585c677ae1cabb72e988809d749b16058a1f1c41ee499f23"
+    },
+    {
+      "image_id": 500663,
+      "row_idx": 39,
+      "split": "test",
+      "path": "coco/000000500663.png",
+      "caption": "A herd of cattle grazing on a lush green field.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000500663.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2452/4046745441_5a2f435499_z.jpg",
+      "license_id": 4,
+      "sha256": "62151d8946e54612dd17264971b4498dc244fad51af02ae9605bb69d38afe81a"
+    },
+    {
+      "image_id": 418281,
+      "row_idx": 40,
+      "split": "test",
+      "path": "coco/000000418281.png",
+      "caption": "two cows outside one laying down and the other standing near a building ",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000418281.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2826/10096943865_4342e11627_z.jpg",
+      "license_id": 4,
+      "sha256": "d9c6765d700b76bb261900c97826cbfa982e9e8ea16c0c839f8886cc8a9893bc"
+    },
+    {
+      "image_id": 572517,
+      "row_idx": 55,
+      "split": "test",
+      "path": "coco/000000572517.png",
+      "caption": "a polar bear following a big winged bird",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000572517.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3744/8754578923_aa3309cca9_z.jpg",
+      "license_id": 4,
+      "sha256": "02257ec20da8cae00eb96e28d600e40d78c4c6c22b61c19c9441b1657db7a073"
+    },
+    {
+      "image_id": 80671,
+      "row_idx": 65,
+      "split": "test",
+      "path": "coco/000000080671.png",
+      "caption": "A person is trying to ski down a snowy slope.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000080671.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7067/7040483871_bae1b789be_z.jpg",
+      "license_id": 4,
+      "sha256": "a14a8acc83a333273fd573c2b4f3473bd2a97f30951084797a5c578c1dc37445"
+    },
+    {
+      "image_id": 577539,
+      "row_idx": 66,
+      "split": "test",
+      "path": "coco/000000577539.png",
+      "caption": "A bowl of banana's, sprinkels, chocolate chips, and marshmellows.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000577539.jpg",
+      "flickr_url": "http://farm4.staticflickr.com/3494/3850219428_10c4b01c88_z.jpg",
+      "license_id": 4,
+      "sha256": "a3369e4ab000f631d68a45621384617ba96e8890b9144855c9248687e6b0cca4"
+    },
+    {
+      "image_id": 486438,
+      "row_idx": 73,
+      "split": "test",
+      "path": "coco/000000486438.png",
+      "caption": "A plate of donuts with a person in the background.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000486438.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7154/6676693439_47455f5609_z.jpg",
+      "license_id": 4,
+      "sha256": "714a9146dc6b49c8bb096c9efc9b5d2d7ee7259259047b8713ab2fe993cf1c7b"
+    },
+    {
+      "image_id": 238866,
+      "row_idx": 77,
+      "split": "test",
+      "path": "coco/000000238866.png",
+      "caption": "tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000238866.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7013/6610035555_f0429c52e9_z.jpg",
+      "license_id": 4,
+      "sha256": "d38fab94cdb415a331ba172b5db4fbc6e6890502cd2541c1700212ce99160d39"
+    },
+    {
+      "image_id": 502737,
+      "row_idx": 79,
+      "split": "test",
+      "path": "coco/000000502737.png",
+      "caption": "A person holding up a chocolate doughnut with a face drawn on it.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000502737.jpg",
+      "flickr_url": "http://farm2.staticflickr.com/1370/1343129188_df1aebda3f_z.jpg",
+      "license_id": 4,
+      "sha256": "6e52ea092b12684d6d259e6a62db86beabfe5406f3644ae68c4263e68ff5cbc1"
+    },
+    {
+      "image_id": 180560,
+      "row_idx": 84,
+      "split": "test",
+      "path": "coco/000000180560.png",
+      "caption": "Two women in a room with one of them holding a cake.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000180560.jpg",
+      "flickr_url": "http://farm9.staticflickr.com/8373/8410408682_986cd1a140_z.jpg",
+      "license_id": 4,
+      "sha256": "6c5eb9371c9a9bbd3b6dcd11666e3d5bf64e6dc2a09e06c8d4c2321bccdb5354"
+    },
+    {
+      "image_id": 39956,
+      "row_idx": 86,
+      "split": "test",
+      "path": "coco/000000039956.png",
+      "caption": "A messy room with door and bed and chair.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000039956.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2692/4164666887_536163f782_z.jpg",
+      "license_id": 4,
+      "sha256": "1e2bb6af44aed641bebc5def9d18d33bcbf55053220fc7802d125bfd61ce0b1b"
+    },
+    {
+      "image_id": 321214,
+      "row_idx": 87,
+      "split": "test",
+      "path": "coco/000000321214.png",
+      "caption": "A baby in plaid shirt eating a frosted cake.",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000321214.jpg",
+      "flickr_url": "http://farm9.staticflickr.com/8030/8037209348_6491cf571e_z.jpg",
+      "license_id": 4,
+      "sha256": "7577a12219835bd637df9967a56cb6f4e047cdbe7ff22790151de89e50767dc0"
+    },
+    {
+      "image_id": 474028,
+      "row_idx": 88,
+      "split": "test",
+      "path": "coco/000000474028.png",
+      "caption": "a group of kids playing soccer in a field",
+      "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000474028.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7086/7258228366_b29766be26_z.jpg",
+      "license_id": 4,
+      "sha256": "7236dd2231a07f90b35727793b46270e6126a8a6cdcef6443bf673ba32205259"
+    }
+  ],
+  "selection": {
+    "wikiart_style": "Impressionism",
+    "allowed_artists": [
+      "alfred-sisley",
+      "camille-pissarro",
+      "childe-hassam",
+      "claude-monet",
+      "edgar-degas",
+      "eugene-boudin",
+      "john-singer-sargent",
+      "paul-cezanne",
+      "pierre-auguste-renoir"
+    ],
+    "coco_license_id": 4,
+    "order": "ascending dataset row index"
+  }
+}

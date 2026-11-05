@@ -1,0 +1,31 @@
+{
+  "config": {
+    "base": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "controlnet": "lllyasviel/control_v11p_sd15_canny",
+    "ip_adapter": "h94/IP-Adapter",
+    "ip_weight": "ip-adapter_sd15.safetensors",
+    "dino": "facebook/dino-vits16",
+    "size": 512,
+    "steps": 30,
+    "cfg": 7.5,
+    "control_scale": 1.0,
+    "ip_scale": 0.6,
+    "canny_low": 100,
+    "canny_high": 200,
+    "seeds": [
+      17
+    ],
+    "negative_prompt": "low quality, blurry, deformed, text, watermark",
+    "style_prompt": ", impressionist painting, visible brushstrokes",
+    "scheduler": "DDIM",
+    "eta": 0.0,
+    "reference_policy": "first_claude_monet_reference_by_row_index"
+  },
+  "manifest_sha256": "9967d6e900e574bb53bcda1d57eaa355d941b03d88aa5da68019c45a37f7c6f6",
+  "model_revisions": {
+    "stable-diffusion-v1-5/stable-diffusion-v1-5": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "lllyasviel/control_v11p_sd15_canny": "115a470d547982438f70198e353a921996e2e819",
+    "h94/IP-Adapter": "018e402774aeeddd60609b4ecdb7e298259dc729",
+    "facebook/dino-vits16": "abe3b354cb6a9b6f146096b14a4a9d7eecbcb4bd"
+  }
+}

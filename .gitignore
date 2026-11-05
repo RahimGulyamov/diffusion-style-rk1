@@ -1,0 +1,10 @@
+models/
+__pycache__/
+*.pyc
+*.part
+data/style/
+data/coco/
+tmp/
+.venv*/
+*.zip
+outputs/reference_panel.png

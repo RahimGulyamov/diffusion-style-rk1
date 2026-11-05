@@ -1,0 +1,29 @@
+{
+  "num_train_timesteps": 1000,
+  "beta_start": 0.00085,
+  "beta_end": 0.012,
+  "beta_schedule": "scaled_linear",
+  "trained_betas": null,
+  "clip_sample": false,
+  "set_alpha_to_one": false,
+  "steps_offset": 1,
+  "prediction_type": "epsilon",
+  "thresholding": false,
+  "dynamic_thresholding_ratio": 0.995,
+  "clip_sample_range": 1.0,
+  "sample_max_value": 1.0,
+  "timestep_spacing": "leading",
+  "rescale_betas_zero_snr": false,
+  "_use_default_values": [
+    "sample_max_value",
+    "clip_sample_range",
+    "thresholding",
+    "dynamic_thresholding_ratio",
+    "rescale_betas_zero_snr",
+    "timestep_spacing",
+    "prediction_type"
+  ],
+  "skip_prk_steps": true,
+  "_class_name": "DDIMScheduler",
+  "_diffusers_version": "0.6.0"
+}

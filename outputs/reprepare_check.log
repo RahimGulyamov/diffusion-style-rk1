@@ -1,0 +1,76 @@
+style 1 3 train
+style 2 14 train
+style 3 22 train
+style 4 25 train
+style 5 40 train
+style 6 43 train
+style 7 44 train
+style 8 57 train
+style 9 67 train
+style 10 71 train
+style 11 74 train
+style 12 75 train
+style 13 76 train
+style 14 77 train
+style 15 78 train
+style 16 79 train
+style 17 81 train
+style 18 84 train
+style 19 85 train
+style 20 86 train
+style 21 89 train
+style 22 90 train
+style 23 92 train
+style 24 94 train
+style 25 97 train
+style 26 116 train
+style 27 119 train
+style 28 122 train
+style 29 126 train
+style 30 134 train
+style 31 141 train
+style 32 143 train
+style 33 148 train
+style 34 151 train
+style 35 155 train
+style 36 157 train
+style 37 160 train
+style 38 161 train
+style 39 172 train
+style 40 177 train
+style 41 178 dev
+style 42 182 dev
+style 43 185 dev
+style 44 186 dev
+style 45 188 dev
+style 46 195 reference
+style 47 198 reference
+style 48 216 reference
+style 49 220 reference
+style 50 228 reference
+coco 1 397133
+coco 2 252219
+coco 3 403385
+coco 4 6818
+coco 5 458054
+coco 6 331352
+coco 7 303818
+coco 8 226111
+coco 9 456496
+coco 10 58636
+coco 11 565778
+coco 12 297343
+coco 13 122745
+coco 14 500663
+coco 15 418281
+coco 16 572517
+coco 17 80671
+coco 18 577539
+coco 19 486438
+coco 20 238866
+coco 21 502737
+coco 22 180560
+coco 23 39956
+coco 24 321214
+coco 25 474028
+Saved manifest: 40 train + 5 style dev + 5 reference; 5 photo dev + 20 test

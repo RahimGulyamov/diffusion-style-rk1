@@ -1,0 +1,46 @@
+Downloading models/base/model_index.json
+Downloading models/base/feature_extractor/preprocessor_config.json
+Downloading models/base/safety_checker/config.json
+Downloading models/base/safety_checker/model.fp16.safetensors
+Saved models/base/feature_extractor/preprocessor_config.json 342
+Downloading models/base/scheduler/scheduler_config.json
+Saved models/base/model_index.json 541
+Downloading models/base/text_encoder/config.json
+Saved models/base/safety_checker/config.json 4723
+Downloading models/base/text_encoder/model.fp16.safetensors
+Saved models/base/scheduler/scheduler_config.json 308
+Downloading models/base/tokenizer/merges.txt
+Saved models/base/text_encoder/config.json 617
+Downloading models/base/tokenizer/special_tokens_map.json
+Saved models/base/tokenizer/special_tokens_map.json 472
+Downloading models/base/tokenizer/tokenizer_config.json
+Saved models/base/tokenizer/merges.txt 524619
+Downloading models/base/tokenizer/vocab.json
+Saved models/base/tokenizer/tokenizer_config.json 806
+Downloading models/base/unet/config.json
+Saved models/base/unet/config.json 743
+Downloading models/base/unet/diffusion_pytorch_model.fp16.safetensors
+Saved models/base/tokenizer/vocab.json 1059962
+Downloading models/base/vae/config.json
+Saved models/base/vae/config.json 547
+Downloading models/base/vae/diffusion_pytorch_model.fp16.safetensors
+Saved models/base/vae/diffusion_pytorch_model.fp16.safetensors 167335342
+Downloading models/controlnet/config.json
+Saved models/controlnet/config.json 996
+Downloading models/controlnet/diffusion_pytorch_model.fp16.safetensors
+Saved models/base/text_encoder/model.fp16.safetensors 246144864
+Downloading models/ip_adapter/models/image_encoder/config.json
+Saved models/ip_adapter/models/image_encoder/config.json 560
+Downloading models/ip_adapter/models/image_encoder/model.safetensors
+Saved models/base/safety_checker/model.fp16.safetensors 608018440
+Downloading models/ip_adapter/models/ip-adapter_sd15.safetensors
+Saved models/ip_adapter/models/ip-adapter_sd15.safetensors 44642768
+Downloading models/dino/config.json
+Saved models/dino/config.json 453
+Downloading models/dino/preprocessor_config.json
+Saved models/dino/preprocessor_config.json 244
+Downloading models/dino/pytorch_model.bin
+Saved models/dino/pytorch_model.bin 86736629
+Saved models/controlnet/diffusion_pytorch_model.fp16.safetensors 722598642
+Saved models/base/unet/diffusion_pytorch_model.fp16.safetensors 1719125304
+Saved models/ip_adapter/models/image_encoder/model.safetensors 2528373448
