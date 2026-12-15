@@ -213,6 +213,7 @@ python independent_review.py tmp/style-review-1.json tmp/style-review-2.json
 
 ## Файлы проекта
 
+- [Результаты проверок и контрольный запуск](VALIDATION.md).
 - [Выборки и источники](data/manifest.json), [подписи для LoRA](data/train_captions.json), [лицензии](SOURCES.md).
 - [Гиперпараметры и конфигурации](final_protocol.py), [базовые настройки](config.json), [версии моделей](outputs/model_revisions.json).
 - [Кэширование энкодеров](encode_train.py), [обучение](train_style.py), [диагностика](probe_style.py).
