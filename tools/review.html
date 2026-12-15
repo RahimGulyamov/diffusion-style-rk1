@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сходство с импрессионизмом · Лист оценки</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1530px;padding:15px 2vw 35px;background:#f8f6f1;color:#17343a;font:16px/1.4 system-ui,sans-serif}
+h1{font-size:clamp(22px,2vw,32px);line-height:1.1;margin:.25em 0}p{margin:.4rem 0}
+header,nav,section{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+nav{padding:10px 0;border-top:1px solid #95aea6;margin-top:12px}
+button,select{padding:.36em .62em;background:white;border:1px solid #829b9d;color:inherit;font:inherit;border-radius:5px}
+button:not(:disabled),select{cursor:pointer}button:not(:disabled):hover{background:#dbf2e9;color:#0a4540}
+button:disabled{opacity:.5}#save{background:#07675f;color:white}#save:not(:disabled):hover{background:#14544b}
+img{width:100%;display:block;max-height:72vh;object-fit:contain;cursor:zoom-in}img.full{max-height:none;cursor:zoom-out}
+section{margin:9px 0;justify-content:center;gap:6px 18px}label{display:flex;gap:7px;align-items:center;font-weight:600}
+select.chosen{background:#d2eadf}summary{cursor:pointer;font-weight:600;color:#00675e}#status{color:#00675e;font-weight:600}
+small{color:#435c63}a{color:#00675e}
+</style>
+<header><h1>Насколько результат похож на живопись?</h1><strong id="status" role="status"></strong></header>
+<p>Сверху показаны фото и пять образцов импрессионизма. Оцените каждую картинку с буквой по сходству с живописью. Сохранность сюжета в этот балл не входит.</p>
+<details><summary>Как поставить оценку от 1 до 5</summary>
+<ol><li>Чёрный кадр или стилизация незаметна.</li><li>Есть тонировка и обводка. Поверхность выглядит плоской или фотографической.</li>
+<li>Мазки видны на части картины. Крупные области остаются гладкими.</li><li>Цвет, свет и фактура мазков согласованы почти по всему кадру.</li>
+<li>Дробная фактура мазков, цветные тени и работа со светом сопоставимы с пятью образцами.</li></ol>
+</details>
+<nav><button id="back">Назад</button><select aria-label="Фотография" id="photo"></select><button id="next">Далее</button><button id="missing">К пропущенным</button><button id="save">Сохранить оценки</button></nav>
+<img id="sheet" alt="Анонимная панель с образцами и результатами" tabindex="0">
+<section id="entries" aria-label="Оценки"></section>
+<small>Чтобы увеличить лист, нажмите на него. Страница работает без сети. После всех 185 оценок сохраните файл JSON. Ответы останутся только на этом устройстве. Для следующего участника откройте файл заново.</small>
+<script>
+const panels=/*PANELS*/,archive=/*VERSION*/;
+const el=id=>document.getElementById(id);
+const ratings={test:{},dev:{}};
+let pos=0;
+const letters="ABCDEFGHIJKLMNOPQ";
+for(const [k,x] of panels.entries()){
+ ratings[x.split][x.photo]=Array(x.count).fill(null);
+ el("photo").add(new Option((k+1)+" / "+panels.length+" · COCO "+x.photo,k));
+}
+const row=x=>ratings[x.split][x.photo];
+function update(){
+ const all=panels.flatMap(x=>row(x)),count=all.filter(Boolean).length;
+ el("status").textContent="Оценено "+count+" из "+all.length;
+ el("save").disabled=count!==all.length;el("missing").disabled=count===all.length;
+ for(const [k,x] of panels.entries())el("photo").options[k].textContent=(k+1)+" / "+panels.length+" · COCO "+x.photo+" · "+row(x).filter(Boolean).length+" из "+x.count;
+}
+function show(k){
+ pos=k;el("photo").value=k;el("back").disabled=k===0;el("next").disabled=k===panels.length-1;
+ const x=panels[k],v=row(x);
+ el("sheet").src=x.src;el("entries").replaceChildren();
+ for(let j=0;j<x.count;j++){
+  const label=document.createElement("label"),s=document.createElement("select");
+  label.textContent=letters[j];s.setAttribute("aria-label","Оценка "+letters[j]);
+  s.add(new Option("—",""));
+  for(let a=1;a<=5;a++)s.add(new Option(a,a));
+  s.value=v[j]||"";s.classList.toggle("chosen",!!v[j]);
+  s.onchange=()=>{v[j]=Number(s.value)||null;s.classList.toggle("chosen",!!v[j]);update()};
+  label.append(s);el("entries").append(label);
+ }
+ update();
+}
+el("photo").onchange=()=>show(Number(el("photo").value));
+el("back").onclick=()=>show(pos-1);el("next").onclick=()=>show(pos+1);
+el("sheet").onclick=()=>el("sheet").classList.toggle("full");
+el("sheet").onkeydown=e=>{if(e.key==="Enter")el("sheet").click()};
+el("missing").onclick=()=>{const k=panels.findIndex(x=>row(x).includes(null));if(k>=0)show(k)};
+el("save").onclick=()=>{
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({archive,ratings},null,2)],{type:"application/json"}));
+ a.download="style-review-"+Date.now()+".json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+show(0);
+</script></html>

@@ -9,5 +9,7 @@ tmp/
 *.zip
 outputs/reference_panel.png
 output/DEMO.html
+output/REVIEW.html
+style-review*.json
 .prep/
 .DS_Store
