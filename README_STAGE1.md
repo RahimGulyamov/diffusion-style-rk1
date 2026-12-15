@@ -1,5 +1,8 @@
 # РК1: диффузионные методы переноса стиля
 
+> Архив первого этапа от 5 ноября. В декабре сервер WikiArt изменил лимит API.
+> Для нового запуска и точного восстановления входов используйте [актуальную инструкцию](README.md).
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RahimGulyamov/diffusion-style-rk1/blob/main/diffusion_style_colab.ipynb)
 
 Автор: Гулямов Рахим. Подготовлено с помощью ИИ.

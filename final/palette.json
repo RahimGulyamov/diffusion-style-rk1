@@ -1,0 +1,23 @@
+{
+  "method": "Hellinger distance of 16x16 OpenCV Lab uint8 a,b histograms. Compare to each reference separately. All methods unfiltered, seed=17.",
+  "stats": {
+    "control": {
+      "n": 19,
+      "reference": 0.8106714770729742,
+      "other_four": 0.6298274509029947,
+      "closest_is_198": 0
+    },
+    "r8_08": {
+      "n": 19,
+      "reference": 0.8130509254197577,
+      "other_four": 0.61754627198803,
+      "closest_is_198": 0
+    },
+    "ip_06": {
+      "n": 19,
+      "reference": 0.4236399865042437,
+      "other_four": 0.6118068912759337,
+      "closest_is_198": 7
+    }
+  }
+}

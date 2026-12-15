@@ -95,6 +95,41 @@ def audit():
     probe=read(OUT/"validation_probe.json")
     assert len(probe["results"])==80
     assert all(r["row_idx"] not in TRAIN and math.isfinite(r["loss"]) for r in probe["results"])
+    from visual_summary import compute
+    import review_order
+    responses=read(OUT/"visual_anonymous.json")
+    for r in visual:
+        name,i=r["split"],int(r["image_id"])
+        pos=ord(r["position"])-ord("A")
+        assert responses[name][str(i)][pos]==int(r["score"])
+        assert review_order.order(name,i)[pos]==r["tag"]
+    assert json.loads(json.dumps(compute()))==read(OUT/"visual_summary.json")
+    for filename in ["metrics.csv","adapter_effect.csv","palette.csv"]:
+        with (OUT/filename).open() as f:
+            lines=list(csv.DictReader(f))
+        assert len(lines)>0
+        if filename=="metrics.csv":
+            assert len(lines)==205
+            for r in lines:
+                m=scores[r["tag"],int(r["image_id"]),int(r["seed"])]
+                assert all(str(v)==r[k] for k,v in m.items())
+        elif filename=="palette.csv":
+            assert len(lines)==3*len([i for i in TEST if not any(scores[t,i,17]["filtered"] for t in MAIN[:3])])
+            stats=read(OUT/"palette.json")["stats"]
+            for tag,v in stats.items():
+                items=[r for r in lines if r["tag"]==tag]
+                assert len(items)==v["n"]
+                assert all(abs(mean(float(r[k]) for r in items)-v[k])<1e-10 for k in ("reference","other_four"))
+        else:
+            data=read(OUT/"adapter_effect.json")
+            for r in lines:
+                i=int(r["image_id"])
+                assert r["output_sha256"]==scores[r["tag"],i,17]["output_sha256"]
+                assert r["control_sha256"]==scores["control",i,17]["output_sha256"]
+                assert 0<=float(r["rgb_mae_255"])<=255
+            for tag,v in data["test_joint"].items():
+                items=[float(r["rgb_mae_255"]) for r in lines if r["tag"]==tag and int(r["image_id"]) in data["common_ids"]]
+                assert len(items)==v["n"] and abs(mean(items)-v["mean"])<1e-10
     print("PASS: all 205 outputs, paired inputs/noise/Canny, layer schedules, 185 visual scores, 80 diagnostic errors and aggregate means")
 
 

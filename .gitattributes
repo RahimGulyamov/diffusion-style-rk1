@@ -4,3 +4,6 @@
 *.npy binary
 *.csv text eol=lf
 *.safetensors binary
+*.json text eol=lf
+*.jsonl text eol=lf
+*.command text eol=lf

@@ -1,35 +1,18 @@
 """Build anonymous visual panels. No method labels or metrics appear on the review sheet."""
 import argparse
-import hashlib
 import json
-import random
+from review_order import block, order
 import csv
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from common import ROOT, read, sha
-from final_protocol import TEST, DEV, MAIN, ARMS, PHOTOS
+from final_protocol import PHOTOS
 
 OUT=ROOT/"final"
 PANEL=ROOT/"tmp"/"review"
 PAINTS=[r for r in read("data/manifest.json")["style_images"] if r["split"]=="reference"]
 PHOTO={r["image_id"]:r for r in PHOTOS}
 COLUMNS="ABCDEFGHIJKLMNOPQ"
-
-
-def block(name):
-    if name=="test":
-        return TEST,MAIN
-    if name=="dev":
-        return DEV,list(ARMS)
-    raise ValueError(name)
-
-
-def order(name,i):
-    """Reproducible shuffle. Keep pairing separate until individual scores are recorded."""
-    tags=list(block(name)[1])
-    rng=random.Random(f"review-2026-12-15-{name}-{i}")
-    rng.shuffle(tags)
-    return tags
 
 
 def panel(name,i):
