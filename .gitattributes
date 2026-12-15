@@ -3,3 +3,4 @@
 *.jpg binary
 *.npy binary
 *.csv text eol=lf
+*.safetensors binary

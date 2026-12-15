@@ -1,0 +1,24 @@
+{
+  "rank": 16,
+  "alpha": 16,
+  "targets": [
+    "to_q",
+    "to_k",
+    "to_v",
+    "to_out.0"
+  ],
+  "updates": 240,
+  "batch_size": 1,
+  "accumulation": 1,
+  "warmup": 10,
+  "lr": 0.0001,
+  "seed": 42,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "loss_scale": 32.0,
+  "precision": "FP16 UNet + FP32 LoRA, loss and AdamW",
+  "checkpointing": true,
+  "encoder_cache": "3cbc6b6fb107f49c8c0f22b0ae8b3bfa43f939619e7893c9e6bd7abd214f3c87",
+  "train_examples": 40,
+  "base_sha256": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21"
+}
