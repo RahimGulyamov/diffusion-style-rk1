@@ -8,3 +8,6 @@ tmp/
 .venv*/
 *.zip
 outputs/reference_panel.png
+output/DEMO.html
+.prep/
+.DS_Store

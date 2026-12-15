@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Перенос стиля · Рахим Гулямов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f4;color:#172d35;font:15px/1.38 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{width:min(1540px,95vw);margin:auto;padding:18px 0 32px}
+header,.tools,.bar,figure>div,.intro,footer,.metrics{display:flex;align-items:center;gap:12px}
+header,footer,.bar,figure>div{justify-content:space-between}
+header{border-bottom:1px solid #b6c9c5;padding-bottom:12px;margin-bottom:15px}
+header img{width:66px;border-radius:3px;cursor:zoom-in}
+h1{font-size:clamp(21px,2.4vw,34px);letter-spacing:-.035em;line-height:1.14;margin:3px 0}
+h2{font-size:16px;margin:0}.k{color:#00665d;text-transform:uppercase;font-weight:700;letter-spacing:.115em;font-size:11px}
+p,figure{margin:0}small,.caption,footer{font-size:13px;color:#49636e}
+button,select{font:inherit;background:white;border-radius:6px;padding:7px 10px;color:inherit;border:1px solid #bbc8c7;max-width:100%;cursor:pointer}
+select{font-weight:600}button:not(:disabled):hover,select:focus,button.on{background:#e1f1ed;border-color:#00665d;color:#00574e}
+button:disabled{opacity:.5;cursor:auto}button:focus-visible,select:focus-visible,img:focus-visible{outline:3px solid #c97646;outline-offset:1px}
+.tools{gap:6px}.tools label{margin:0 3px 0 10px}.bar{margin-bottom:16px}
+#photo{min-width:285px}
+.panes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+figure>div:first-child{height:38px;margin-bottom:7px}
+figure>div select{width:100%;background:transparent;border-width:0 0 2px;border-radius:0;border-color:#a44828;padding-left:1px;font-size:17px}
+figure:last-child>div select{border-color:#00665d}
+#mode{font-size:13px}
+figure>img{display:block;width:100%;aspect-ratio:1;object-fit:contain;cursor:zoom-in;background:#eef0ed}
+.metrics{padding:10px 0;justify-content:space-between;gap:5px;flex-wrap:wrap;align-items:start}
+.metrics strong{display:block;line-height:1.22;font-size:clamp(17px,1.55vw,26px);font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.metrics span{font-size:12px;color:#49636e}
+#original{padding-top:12px;color:#49636e;font-size:14px}
+.info{margin:11px 0 0;padding-top:12px;border-top:1px solid #b6c9c5;display:grid;grid-template-columns:1fr 2.1fr;gap:15px}
+summary{font-size:14px;cursor:pointer;font-weight:600;color:#00665d}details p{padding:7px 0;color:#355561}
+footer{margin:14px 0 0;align-items:start;font-size:12.5px}
+dialog{background:#fff;border:0;border-radius:6px;max-height:98vh;max-width:96vw;padding:10px;color:inherit}
+dialog::backdrop{background:#071922dc}dialog img{display:block;width:min(83vh,87vw);cursor:zoom-out;margin:6px 0 0}dialog div{display:flex;justify-content:space-between;align-items:center}
+#warning{color:#9c3519;font-weight:600}.bad{color:#9c3519}
+@media(min-aspect-ratio:17/9) and (min-width:960px){main{max-width:min(1400px,190vh)}header{padding-bottom:7px;margin-bottom:10px}header img{width:54px}.bar{margin-bottom:8px}main{padding-top:8px}.info{margin-top:0}}
+@media(max-width:985px){.bar,.tools{flex-wrap:wrap}.bar{gap:8px}.panes{gap:10px}.metrics{display:grid;grid-template-columns:repeat(2,1fr)}figure>div select{font-size:14px}figure>div{flex-wrap:wrap;gap:1px}figure>div:first-child{height:50px}#mode{font-size:12px}h2{font-size:14px}footer{flex-wrap:wrap}}
+@media(max-width:660px){.panes,.info{grid-template-columns:1fr}#photo{min-width:0;flex:1}header .k{font-size:9px}header img{width:44px}.intro{gap:6px}.intro small{display:none}.tools,.bar{gap:4px}select,button{font-size:14px;padding:7px 6px}.tools label{margin-left:4px}.metrics{display:flex}figure>div:first-child{height:auto}.bar .tools:first-child{width:100%}}
+</style>
+</head>
+<body><main>
+<header>
+<div><div class="k" id="stamp">Рахим Гулямов · Итоговый проект</div><h1>Перенос стиля на фотографии</h1></div>
+<div class="intro"><div><b>Клод Моне</b><br><small>Образец IP-Adapter · WikiArt 198</small></div><img id="ref" tabindex="0" alt="Моне, образец IP-Adapter"></div>
+</header>
+<div class="bar">
+<div class="tools"><button id="prev" aria-label="Предыдущее фото">←</button><select id="photo" aria-label="Фотография"></select><button id="next" aria-label="Следующее фото">→</button><span id="pos" class="caption"></span></div>
+<div class="tools"><button id="grid">Ранги и веса</button><button id="rise">Рост веса</button><button id="base">Основная пара</button><label for="seed">Seed</label><select id="seed"></select></div>
+</div>
+<section class="panes">
+<figure><div><h2 id="title">Исходная фотография</h2><button id="mode">Показать Canny</button></div><img tabindex="0" id="input" alt="Фотография COCO">
+<p id="original"></p></figure>
+<figure><div><select id="left" aria-label="Первый метод"></select></div><img tabindex="0" id="leftImg" alt="Первый результат"><div id="leftMet" class="metrics"></div></figure>
+<figure><div><select id="right" aria-label="Второй метод"></select></div><img tabindex="0" id="rightImg" alt="Второй результат"><div id="rightMet" class="metrics"></div></figure>
+</section>
+<p id="warning" role="status"></p>
+<div class="info"><div><b id="setup"></b><div class="caption">CFG 7,5 · ControlNet 1,0 · Canny 100/200</div></div>
+<div><div class="k">Общий текстовый запрос</div><p id="prompt"></p></div></div>
+<footer><details><summary>Как читать сравнение</summary>
+<p id="about">На test для каждого фото есть пять вариантов. Чтобы сравнить все 17 конфигураций, выберите фото из dev. Команда «Ранги и веса» откроет первое такое фото. Веса со стрелкой меняются линейно, их среднее совпадает с постоянным вариантом. Для пяти сцен доступны дополнительные seed 29 и 43.</p>
+<p>Edge F1 сопоставляет границы с допуском два пикселя. Косинус DINO оценивает сохранение содержания. Стиль по шкале от 1 до 5 оценил один ИИ-ассистент для архивных результатов с seed 17. Прочерк означает отсутствие оценки. Время одного вызова приведено без загрузки весов.</p>
+<p>Цифры рассчитаны по исходным PNG. Для быстрого просмотра здесь хранятся JPEG-копии. Нажмите изображение, чтобы увеличить его. Клавиши со стрелками меняют фотографию, клавиша C переключает контуры.</p>
+</details><span id="hash"></span></footer>
+<dialog id="zoom"><div><b id="ztitle"></b><button id="close">Закрыть</button></div><img id="large" alt="Увеличенное изображение"></dialog>
+</main>
+<script>
+const db=/*EXPERIMENT*/;
+const $=id=>document.getElementById(id),items=db.items;
+let index=0,edge=false;
+const now=()=>items[index], variants=()=>now().seeds[$("seed").value];
+const fmt=(n,d=3)=>n.toFixed(d).replace(".",",");
+function opts(node,entries,value){
+ node.replaceChildren(...entries.map(([id,t])=>new Option(t,id)));
+ if(entries.some(e=>String(e[0])===String(value)))node.value=value;
+ node.disabled=entries.length===1;
+}
+function showInput(){
+ $("input").src=edge?now().canny:now().photo;
+ $("input").alt=(edge?"Canny":"COCO")+" "+now().id;
+ $("title").textContent=edge?"Контуры Canny":"Исходная фотография";
+ $("mode").textContent=edge?"Вернуть фото":"Показать Canny";
+ $("mode").classList.toggle("on",edge);
+ $("original").textContent="COCO "+now().id+"  ·  "+now().split+"  ·  "+(edge?"Карта общая для всех вариантов":"Центральный фрагмент 512 × 512");
+}
+function display(){
+ const v=variants(),bad=[];
+ for(const side of ["left","right"]){
+  const tag=$(side).value,m=v[tag];$(side+"Img").src=m.data;
+  $(side+"Img").alt=db.labels[tag]+" · COCO "+now().id;
+  const met=$(side+"Met");met.replaceChildren();
+  for(const [name,value] of [["Edge F1",fmt(m.f1)],["DINO",fmt(m.dino)],["Стиль",m.style===null?"—":m.style+" / 5"],["Время",fmt(m.time,1)+" с"]]){
+    const cell=document.createElement("div"),n=document.createElement("span"),x=document.createElement("strong");
+    n.textContent=name;x.textContent=value;cell.append(n,x);met.append(cell);
+  }
+  if(m.filtered)bad.push(db.labels[tag]);
+ }
+ const a=v[$("left").value],b=v[$("right").value];
+ $("warning").textContent=bad.length?"Чёрный кадр после штатного фильтра. "+bad.join(", "):"";
+ $("setup").textContent="SD 1.5  ·  DDIM, шагов "+a.steps;
+ $("hash").textContent=a.noise===b.noise?"Одинаковый шум · SHA-256 "+a.noise+"…":"Проверьте начальные шумы";
+ $("rise").disabled=!v.ip_up;
+ $("base").disabled=!(v.ip_06&&v.r8_08);
+}
+function setPair(a,b){
+ const keys=Object.keys(variants()),choices=keys.map(k=>[k,db.labels[k]]);
+ opts($("left"),choices,a);
+ opts($("right"),choices,b);
+ if($("right").value===$("left").value)$("right").value=keys.find(k=>k!==$("left").value);
+ display();
+}
+function choose(idx,a=$("left").value||"ip_06",b=$("right").value||"r8_08",s=$("seed").value||"17"){
+ index=(idx+items.length)%items.length;
+ $("photo").value=index;
+ $("pos").textContent=items.length===1?"":(index+1)+" / "+items.length;
+ $("prompt").textContent=now().prompt;
+ opts($("seed"),Object.keys(now().seeds).map(s=>[s,s]),s);
+ showInput();setPair(a,b);
+}
+function changed(side){
+ const other=side==="left"?"right":"left";
+ if($(side).value===$(other).value)$(other).value=Object.keys(variants()).find(t=>t!==$(side).value);
+ display();
+}
+opts($("photo"),items.map((v,i)=>[i,v.title+" · "+v.split]),0);
+$("prev").onclick=()=>choose(index-1);$("next").onclick=()=>choose(index+1);
+$("prev").disabled=$("next").disabled=items.length===1;
+$("photo").onchange=()=>choose(Number($("photo").value));
+$("seed").onchange=()=>setPair($("left").value,$("right").value);
+$("mode").onclick=()=>{edge=!edge;showInput()};
+$("left").onchange=()=>changed("left");$("right").onchange=()=>changed("right");
+$("grid").onclick=()=>choose(items.findIndex(i=>i.split==="dev"),"r4_08","r16_08","17");
+$("grid").disabled=!items.some(i=>i.split==="dev"&&i.seeds[17]?.r4_08);
+$("rise").onclick=()=>{const lora=$("left").value.startsWith("r");setPair(lora?"r8_08":"ip_06",lora?"r8_up":"ip_up")};
+$("base").onclick=()=>setPair("ip_06","r8_08");
+$("ref").src=db.ref;
+if(db.live){
+ $("stamp").textContent="Свежая генерация · Рахим Гулямов";
+ $("about").textContent="Две новые генерации с совпадающими условиями. Метрики рассчитаны после генерации. Архивные оценки стиля не переносятся.";
+ for(const id of ["base","grid","rise"])$(id).hidden=true;
+}
+for(const id of ["input","leftImg","rightImg","ref"]){
+ const el=$(id);el.onclick=()=>{$("large").src=el.src;$("ztitle").textContent=el.alt;$("zoom").showModal()};
+ el.onkeydown=e=>{if(e.key==="Enter")el.click()};
+}
+$("large").onclick=$("close").onclick=()=>$("zoom").close();
+document.onkeydown=e=>{
+ if($("zoom").open||e.target.tagName==="SELECT"||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==="ArrowRight")choose(index+1);
+ if(e.key==="ArrowLeft")choose(index-1);
+ if(e.code==="KeyC")$("mode").click();
+};
+choose(0);
+</script></body></html>
